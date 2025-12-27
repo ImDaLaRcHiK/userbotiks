@@ -1,0 +1,5 @@
+services:
+  - type: worker
+    name: userbotiks
+    runtime: python
+    startCommand: python bot3.py
